@@ -1,8 +1,9 @@
 <html>
 <head>
 <title>
-wecome to boostagram</title>
+wecome t instagram</title>
 <script type="text"/"javascript">
 </head>
 <body>
+
 <h1>Registartion form1</h>
